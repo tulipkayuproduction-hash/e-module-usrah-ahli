@@ -16,7 +16,6 @@ window.APP_CONFIG = {
     messagingSenderId: "193115947996",
     appId: "1:193115947996:web:b711c499a0d656e59ec519"
   },
-  */
   APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbxJwykwdMApLBTFQIQC-fsg9X9xZDr1awNKpcSI9y6ZE1cnciNCd4oVTG6HtuGxfjDq/exec",
   PASS_PERCENT: 70,
   ORG_NAME: "Usrah Ahli",
