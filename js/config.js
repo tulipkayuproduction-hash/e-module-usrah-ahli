@@ -8,8 +8,6 @@
    2. APPS_SCRIPT_URL: URL Web App Apps Script (berakhir /exec).
    ========================================================= */
 window.APP_CONFIG = {
-  FIREBASE: null,
-  /* contoh:
   FIREBASE: {
     apiKey: "AIzaSyAQUVnchvf7aeJsw6_Mc1kvkIDpDQ7PyOY",
     authDomain: "e-module-usrah-ahli.firebaseapp.com",
