@@ -1,6 +1,6 @@
 /* Service Worker - E-Modul Usrah Ahli
    Naikkan VERSION setiap kali anda mengemas kini kandungan supaya pengguna mendapat versi baharu. */
-const VERSION = "emodul-v1.2.0";
+const VERSION = "emodul-v1.2.1";
 const ASSETS = [
   "./", "./index.html", "./manifest.webmanifest",
   "./css/style.css",
