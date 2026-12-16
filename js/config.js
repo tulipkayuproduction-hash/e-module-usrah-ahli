@@ -19,7 +19,7 @@ window.APP_CONFIG = {
     appId: "1:193115947996:web:b711c499a0d656e59ec519"
   },
   */
-  APPS_SCRIPT_URL: "",
+  APPS_SCRIPT_URL: "https://script.google.com/macros/s/AKfycbzmYlYjFAUmT2E6-dOLRamsfzDVaYKfyM_C5ERxZ-E/dev",
   PASS_PERCENT: 70,
   ORG_NAME: "Usrah Ahli",
   USE_SHEET_QUESTIONS: true
